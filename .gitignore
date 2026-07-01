@@ -1,0 +1,11 @@
+.anchor/
+.devnet/
+.local-frontend-sessions.json
+.local-validator-ledger/
+target/
+node_modules/
+test-ledger/
+
+*.rs.bk
+.DS_Store
+yarn-error.log

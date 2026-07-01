@@ -1,0 +1,21 @@
+pub const CONFIG_SEED: &[u8] = b"config";
+pub const MARKET_SEED: &[u8] = b"market";
+pub const MARKET_AUTHORITY_SEED: &[u8] = b"market_authority";
+pub const POSITION_SEED: &[u8] = b"position";
+pub const TRADER_EPOCH_SEED: &[u8] = b"trader_epoch";
+pub const CREDIT_POOL_SEED: &[u8] = b"credit_pool";
+pub const TRADER_STATE_SEED: &[u8] = b"trader";
+pub const LIQUIDATOR_STATE_SEED: &[u8] = b"liquidator";
+pub const REBALANCE_CAP_SEED: &[u8] = b"rebalance_cap";
+pub const REDEEM_REQUEST_SEED: &[u8] = b"redeem_request";
+pub const COLLATERAL_SEED: &[u8] = b"collateral";
+pub const RESERVE_SEED: &[u8] = b"reserve";
+pub const NONCE_SEED: &[u8] = b"nonce";
+
+pub const SECONDS_PER_DAY: u64 = 86_400;
+pub const BPS_DENOMINATOR: u128 = 10_000;
+pub const MAX_EXCHANGE_RATE_INCREASE_BPS: u128 = 100;
+pub const MAX_INSTANT_REDEEM_FEE_BIPS: u16 = 2_500;
+pub const EPOCH_UPDATE_INTERVAL_SECONDS: i64 = 8 * 60 * 60;
+pub const DEFAULT_REDEEM_DELAY_SECONDS: i64 = 8 * 60 * 60;
+pub const MINIMUM_SHARE: u64 = 1_000;

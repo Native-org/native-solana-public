@@ -1,0 +1,21 @@
+[workspace]
+members = [
+    "programs/*",
+]
+resolver = "2"
+
+[profile.release]
+codegen-units = 1
+lto = "fat"
+overflow-checks = true
+
+[profile.release.build-override]
+codegen-units = 1
+incremental = false
+opt-level = 3
+
+[workspace.dependencies]
+anchor-lang = "0.31.1"
+anchor-spl = "0.31.1"
+serde_json = "=1.0.145"
+solana-program = "=2.1.14"

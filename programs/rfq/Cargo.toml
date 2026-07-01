@@ -1,0 +1,22 @@
+[package]
+name = "rfq"
+version = "0.1.0"
+description = "Solana-native RFQ router program"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "rfq"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build", "credit-vault/idl-build"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+
+[dependencies]
+anchor-lang = { workspace = true, features = ["init-if-needed"] }
+anchor-spl = { workspace = true }
+credit-vault = { path = "../credit-vault", features = ["cpi"] }

@@ -1,0 +1,21 @@
+[package]
+name = "credit-vault"
+version = "0.1.0"
+description = "Solana-native CreditVault program"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "credit_vault"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+
+[dependencies]
+anchor-lang = { workspace = true, features = ["init-if-needed"] }
+anchor-spl = { workspace = true }

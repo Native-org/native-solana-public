@@ -1,0 +1,34 @@
+[toolchain]
+anchor_version = "0.31.1"
+solana_version = "2.1.14"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+credit_vault = "CqHcymefE3s4GGa2Sscj3sPyRHmRDhbyLcozmKnZ5APo"
+rfq = "7pbdnWcmBLpykWYacHJZn96sCen7uM8iDRiy1Gu3gSbM"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[workspace]
+members = ["programs/*"]
+
+[scripts]
+test = "yarn test"
+
+[test]
+startup_wait = 30000
+shutdown_wait = 2000
+upgradeable = false
+
+[test.validator]
+bind_address = "127.0.0.1"
+ledger = ".anchor/test-ledger"
+rpc_port = 18999
